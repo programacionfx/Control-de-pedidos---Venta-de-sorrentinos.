@@ -1,0 +1,6 @@
+{
+  "name": "Control de Pedidos",
+  "description": "Control de Pedidos de Pastas y Sorrentinos Artesanales",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

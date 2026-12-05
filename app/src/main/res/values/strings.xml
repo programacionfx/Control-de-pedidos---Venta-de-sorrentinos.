@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Control de Pedidos</string>
+    <string name="app_subtitle">Pastas y Sorrentinos Artesanales</string>
+    <string name="logo_content_description">Logo de sorrentinos artesanales</string>
+    <string name="file_provider_authority">com.aistudio.stockolmo.pstrkt.fileprovider</string>
+</resources>
